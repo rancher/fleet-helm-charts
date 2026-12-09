@@ -953,6 +953,33 @@ entries:
       catalog.cattle.io/release-name: fleet
       helm.sh/images: |
         - name: fleet
+          image: rancher/fleet:v0.13.19-rc.1
+        - name: fleet-agent
+          image: rancher/fleet-agent:v0.13.19-rc.1
+    apiVersion: v2
+    appVersion: 0.13.19-rc.1
+    created: "2026-12-09T17:17:36.587939469Z"
+    description: Fleet Controller - GitOps at Scale
+    digest: 55afd9891d740472dd065a5cbc344271e22dc1ecbfa274ca45ec86a00cf53414
+    icon: https://charts.rancher.io/assets/logos/fleet.svg
+    name: fleet
+    urls:
+    - https://github.com/rancher/fleet/releases/download/v0.13.19-rc.1/fleet-0.13.19-rc.1.tgz
+    version: 0.13.19-rc.1
+  - annotations:
+      catalog.cattle.io/auto-install: fleet-crd=match
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/experimental: "true"
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/kube-version: '>= 1.28.0-0 < 1.34.0-0'
+      catalog.cattle.io/namespace: cattle-fleet-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux,windows
+      catalog.cattle.io/provides-gvr: clusters.fleet.cattle.io/v1alpha1
+      catalog.cattle.io/rancher-version: '>= 2.12.0-0 < 2.13.0-0'
+      catalog.cattle.io/release-name: fleet
+      helm.sh/images: |
+        - name: fleet
           image: rancher/fleet:v0.13.19-beta.1
         - name: fleet-agent
           image: rancher/fleet-agent:v0.13.19-beta.1
@@ -4064,6 +4091,28 @@ entries:
       catalog.cattle.io/release-name: fleet-agent
       helm.sh/images: |
         - name: fleet-agent
+          image: rancher/fleet-agent:v0.13.19-rc.1
+    apiVersion: v2
+    appVersion: 0.13.19-rc.1
+    created: "2026-12-09T17:17:36.588237366Z"
+    description: Fleet Agent - GitOps at Scale
+    digest: 076652624fcebafbe5931b910e7c243c802eafaf8396f0e3de50891e382fdbcb
+    icon: https://charts.rancher.io/assets/logos/fleet.svg
+    name: fleet-agent
+    urls:
+    - https://github.com/rancher/fleet/releases/download/v0.13.19-rc.1/fleet-agent-0.13.19-rc.1.tgz
+    version: 0.13.19-rc.1
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/kube-version: '>= 1.28.0-0 < 1.34.0-0'
+      catalog.cattle.io/namespace: cattle-fleet-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux,windows
+      catalog.cattle.io/rancher-version: '>= 2.12.0-0 < 2.13.0-0'
+      catalog.cattle.io/release-name: fleet-agent
+      helm.sh/images: |
+        - name: fleet-agent
           image: rancher/fleet-agent:v0.13.19-beta.1
     apiVersion: v2
     appVersion: 0.13.19-beta.1
@@ -6591,6 +6640,23 @@ entries:
       catalog.cattle.io/permits-os: linux,windows
       catalog.cattle.io/release-name: fleet-crd
     apiVersion: v2
+    appVersion: 0.13.19-rc.1
+    created: "2026-12-09T17:17:36.589861842Z"
+    description: Fleet CustomResourceDefinitions
+    digest: a048ee3181b1800fcbe2366b5c29c891b8df1edfbfc87e14fca69290dc936cbd
+    icon: https://charts.rancher.io/assets/logos/fleet.svg
+    name: fleet-crd
+    urls:
+    - https://github.com/rancher/fleet/releases/download/v0.13.19-rc.1/fleet-crd-0.13.19-rc.1.tgz
+    version: 0.13.19-rc.1
+  - annotations:
+      catalog.cattle.io/certified: rancher
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/namespace: cattle-fleet-system
+      catalog.cattle.io/os: linux
+      catalog.cattle.io/permits-os: linux,windows
+      catalog.cattle.io/release-name: fleet-crd
+    apiVersion: v2
     appVersion: 0.13.19-beta.1
     created: "2026-12-08T08:37:37.591092074Z"
     description: Fleet CustomResourceDefinitions
@@ -8334,4 +8400,4 @@ entries:
     urls:
     - https://github.com/rancher/fleet/releases/download/v0.5.3/fleet-crd-0.5.3.tgz
     version: 0.5.3
-generated: "2026-12-09T17:15:29.836971001Z"
+generated: "2026-12-09T17:17:36.587189945Z"
